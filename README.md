@@ -1,95 +1,111 @@
-<h1 align="center">Hi 👋, I'm M. Atta Ur Rehman Khan</h1>
-<h3 align="center">🤖 Passionate AI Developer | 🐍 Python Programmer | 📊 Data Specialist</h3>
+<h1 align="center">Hi 👋, I'm M Atta Ur Rehman Khan</h1>
+<h3 align="center">AI &amp; Data Science Professional · Builder of AI Platforms, Learning Websites &amp; Games</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F8FF0&center=true&vCenter=true&width=600&lines=Building+AI-powered+Websites+%F0%9F%A4%96;Learning+Machine+Learning+%26+Data+Science+%F0%9F%93%8A;Future+AI+Engineer+in+the+making+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F8FF0&center=true&vCenter=true&width=640&lines=Creator+of+MODELFORGE+AI+%F0%9F%A4%96;Building+AI+%26+Machine+Learning+Platforms+%F0%9F%93%8A;Free+Learning+Tools+for+Everyone+%F0%9F%8E%93;AI+%26+Data+Science+Student+%40+Saylani+IT+Training+%F0%9F%9A%80" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="https://mattaurrehmankhan.netlify.app"><img src="https://img.shields.io/badge/Portfolio-Website-0a66c2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio Website" /></a>
+  <a href="https://wa.me/923482678524"><img src="https://img.shields.io/badge/WhatsApp-0348--2678524-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 </p>
 
 ---
 
 ## 🚀 About Me
 
-🎖️ **Ex-Army Soldier** turned tech enthusiast — discipline and consistency drive everything I build.
-🐍 Currently **learning Python** and strengthening my programming foundation.
-🧠 **Enrolled in Artificial Intelligence & Data Science**, exploring how algorithms and data power intelligent systems.
-🏏 A passionate **cricket lover** in my free time.
+AI & Data Science professional from **Karachi, Pakistan**. I design and build complete, working AI platforms and free learning tools — every project below is live and free to use.
 
-> 🎯 **Future Goal:** To become a skilled **AI Engineer** 🤖 and join a leading AI industry — building **AI-powered websites 🌐, applications 📱, and games 🎮** that create real impact.
-
-- 🔭 Currently working on: **Python & AI-based mini projects**
-- 🌱 Currently learning: **Python, Data Science & AI fundamentals**
-- 💬 Ask me about: **Python, AI Basics, Data Science**
-- 📫 Reach me at: **attarehmanrao@gmail.com**
-- ⚡ Fun fact: **Discipline from the army, curiosity from AI!**
+- 🎓 Currently studying **AI, Machine Learning & Data Science** (Saylani IT Training)
+- 🤖 Creator of **MODELFORGE AI** — a full AI & ML engineering studio that runs in the browser
+- 🎖️ Background: **Pakistan Army (4 years)**, Retail Manager (5 years), Cashier at Colgate Pakistan (3 years) — discipline and consistency in everything I build
+- 🏏 Cricket lover · 🎯 Hunting enthusiast
+- 📫 Reach me at: **attahrehmanrao@gmail.com**
 
 ---
 
-## 👨‍💻 Connect with me
-<p align="left">
-  <a href="https://www.linkedin.com/in/m-atta-ur-rehman-khan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-  <a href="https://www.facebook.com/share/1GECeDocc4/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Facebook" height="30" width="40" /></a>
-  <a href="https://www.instagram.com/786attarehman" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" /></a>
-</p>
+## 🌟 My Projects
+
+### 🌐 Live Web Apps
+
+| Project | What it is | Live Demo |
+|---|---|---|
+| 🤖 **MODELFORGE AI** | AI & Machine Learning Engineering Studio — data analysis, model training, evaluation, prediction & export | [modelforge-ai.netlify.app](https://modelforge-ai.netlify.app) |
+| 🎓 **AI Dost** | Free AI/ML learning platform — 9 modules, 71 topics, lessons with diagrams and 100 MCQs per topic | [aidost-app.netlify.app](https://aidost-app.netlify.app) |
+| 🧒 **Baby Buddy** | Free kids' learning site — Quran (Qaida, Surahs, Kalimas, Duas) + school learning with tap-to-speak picture cards | [babybuddy-new.netlify.app](https://babybuddy-new.netlify.app) |
+| 📄 **CV Dost** | Free CV builder with live preview + passport photo maker, in 20 languages | [cvdost.netlify.app](https://cvdost.netlify.app) |
+| ❤️ **PDF Loves Me** | 14 free PDF tools that run entirely in the browser — merge, split, compress, convert, OCR & more | [pdflovesme-app.netlify.app](https://pdflovesme-app.netlify.app) |
+| 🎨 **DesignDost** | Design services & portfolio website | [designdoost.netlify.app](https://designdoost.netlify.app) |
+| 🛍️ **Delta Drop** | Product showcase & drops website | [deltadrop.netlify.app](https://deltadrop.netlify.app) |
+| 🎵 **TikAura** | TikTok-style entertainment web app | [tikaura.netlify.app](https://tikaura.netlify.app) |
+| 🌐 **My Portfolio** | Personal portfolio — projects, experience & certificates | [mattaurrehmankhan.netlify.app](https://mattaurrehmankhan.netlify.app) |
+
+### 🚧 In Development
+
+| Project | What it is | Status |
+|---|---|---|
+| 👑 **LUDIQORA** | Premium Ludo game — royal gold & purple board, voice chat, 14 game modes (web + Android) | 🔨 In development |
+| 🧟 **ZOMBRAITH: The Last Dominion** | Offline 3D zombie survival shooter — 13 maps, boss battles, base building (Android) | 🔨 In development |
+| 🧠 **NEXORA AI** | Public AI SaaS platform — chat, document intelligence, agents & data analyst tools | 🔨 In development |
+| 🎓 **AI Dost — Full Version** | All 9 modules with complete lessons & 7,100 MCQs (Module 1 already live) | 🔨 In development |
 
 ---
 
-## 🛠️ Languages & Tools
+## 🛠️ Skills & Tools
+
 <p align="left">
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/> </a>
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="40" height="40"/> </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/> </a>
-  <a href="https://github.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="40" height="40"/> </a>
-  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VSCode" width="40" height="40"/> </a>
+  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/></a>
+  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="40" height="40"/></a>
+  <a href="https://numpy.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" width="40" height="40"/></a>
+  <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit-learn" width="40" height="40"/></a>
+  <a href="https://www.tensorflow.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" width="40" height="40"/></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/></a>
+  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/></a>
+  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/></a>
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/></a>
 </p>
+
+**Machine Learning · Data Analysis · Data Visualisation · Deep Learning basics · Prompt Engineering · Building free AI tools for the web**
+
+---
+
+## 🏆 Certifications
+
+**11 professional certificates** — Cisco · Microsoft · Simplilearn
+📜 See them here: [my-certifications](https://github.com/attarehmanrao-source/my-certifications)
+
+---
+
+## 💼 Experience
+
+| Role | Organisation | Duration |
+|---|---|---|
+| Manager | Kid & Kids | 5 years |
+| Cashier | Colgate Pakistan | 3 years |
+| Serviceman | Pakistan Army | 4 years |
+
+🎓 Education: Intermediate — Government College Bhakkar
 
 ---
 
 ## 📊 GitHub Stats
-<p align="left">
-  <img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=attarehmanrao-source&show_icons=true&theme=default&count_private=true" />
-  <img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=attarehmanrao-source&layout=compact&theme=default" />
-</p>
-<p align="left">
-  <img src="https://streak-stats.demolab.com?user=attarehmanrao-source&theme=default" alt="GitHub Streak"/>
-</p>
-
----
-
-## 🏆 My Verified Certifications (11)
-### 🎓 A journey of continuous learning in AI, Data Science & Software Engineering
-All certificates issued by **Cisco, Microsoft, and Simplilearn SkillUp**. Click the icon to view the full certificate.
-
----
-
-### 🤖 Artificial Intelligence & Machine Learning
-| Certification | Issuer | Certificate |
-| :--- | :--- | :---: |
-| Introduction to Artificial Intelligence | Simplilearn SkillUp | [<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" width="32"/>](intro_to_ai.jpg) |
-| Artificial Intelligence Beginners Guide | Simplilearn SkillUp | [<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" width="32"/>](ai_beginners_guide.jpg) |
-| Cisco Modern AI | Cisco | [<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" width="32"/>](cisco-modern-ai.jpg) |
-
----
-
-### 🐍 Python Programming & Development
-| Certification | Issuer | Certificate |
-| :--- | :--- | :---: |
-| Python for Beginners | Simplilearn SkillUp | [<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="32"/>](python_for_beginners.jpg) |
-| Cisco Python Essentials 1 | Cisco | [<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="32"/>](cisco-python-essentials-1.jpg) |
-| Cisco Python Essentials 2 | Cisco | [<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="32"/>](cisco-python-essentials-2.jpg) |
-| MS Pytest Framework | Microsoft | [<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytest/pytest-original.svg" width="32"/>](ms-pytest.jpg) |
-
----
-
-### 📊 Data Science, Applied Projects & Hackathons
-| Certification | Issuer | Certificate |
-| :--- | :--- | :---: |
-| Cisco Data Science | Cisco | [<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="32"/>](cisco-data-science.jpg) |
-| MS Copilot Mini Game | Microsoft | [<img src="https://cdn.simpleicons.org/githubcopilot" width="32"/>](ms-copilot-minigame.jpg) |
-| MS Minecraft Python | Microsoft | [<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="32"/>](ms-minecraft-python.jpg) |
-| Coding Night Hackathon | Hackathon | [<img src="https://cdn.simpleicons.org/hackthebox/9FEF00" width="32"/>](coding-night-hackathon.jpg) |
-
----
 
 <p align="center">
-  ⭐ <b>Thanks for visiting my profile! Let's build something amazing with AI.</b> ⭐
+  <img src="https://github-readme-stats.vercel.app/api?username=attarehmanrao-source&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=attarehmanrao-source&layout=compact&theme=tokyonight" alt="Top Languages" height="165" />
 </p>
+
+---
+
+## 👨‍💻 Connect With Me
+
+<p align="left">
+  <a href="https://www.youtube.com/@attarehmanrao" target="_blank"><img src="https://img.shields.io/badge/YouTube-@attarehmanrao-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://www.instagram.com/atta.rehman.rao.2025" target="_blank"><img src="https://img.shields.io/badge/Instagram-atta.rehman.rao.2025-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.facebook.com/atta.rehman.rao.2025" target="_blank"><img src="https://img.shields.io/badge/Facebook-atta.rehman.rao.2025-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://www.fiverr.com/attarehmanrao" target="_blank"><img src="https://img.shields.io/badge/Fiverr-attarehmanrao-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr" /></a>
+</p>
+
+---
+
+<p align="center"><b>Developed by M ATTA UR REHMAN KHAN</b> · WhatsApp: 0348-2678524</p>
