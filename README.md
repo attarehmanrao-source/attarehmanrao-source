@@ -31,7 +31,7 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
 | Project | What it is | Live Demo |
 |---|---|---|
 | 🤖 **MODELFORGE AI** | AI & Machine Learning Engineering Studio — data analysis, model training, evaluation, prediction & export | [modelforge-ai.netlify.app](https://modelforge-ai.netlify.app) |
-| 🎓 **AI Dost** | Free AI/ML learning platform — 9 modules, 71 topics, lessons with diagrams and 100 MCQs per topic | [aidost-app.netlify.app](https://aidost-app.netlify.app) |
+| 🎓 **ASTRA AI** | Free AI/ML learning platform — 9 modules, 71 topics, 7,100 MCQs, lessons with diagrams, in a premium 3D-glass interface | [astraailab.netlify.app](https://astraailab.netlify.app) |
 | 🧒 **Baby Buddy** | Free kids' learning site — Quran (Qaida, Surahs, Kalimas, Duas) + school learning with tap-to-speak picture cards | [babybuddy-new.netlify.app](https://babybuddy-new.netlify.app) |
 | 📄 **CV Dost** | Free CV builder with live preview + passport photo maker, in 20 languages | [cvdost.netlify.app](https://cvdost.netlify.app) |
 | ❤️ **PDF Loves Me** | 14 free PDF tools that run entirely in the browser — merge, split, compress, convert, OCR & more | [pdflovesme-app.netlify.app](https://pdflovesme-app.netlify.app) |
@@ -47,7 +47,6 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
 | 👑 **LUDIQORA** | Premium Ludo game — royal gold & purple board, voice chat, 14 game modes (web + Android) | 🔨 In development |
 | 🧟 **ZOMBRAITH: The Last Dominion** | Offline 3D zombie survival shooter — 13 maps, boss battles, base building (Android) | 🔨 In development |
 | 🧠 **NEXORA AI** | Public AI SaaS platform — chat, document intelligence, agents & data analyst tools | 🔨 In development |
-| 🎓 **AI Dost — Full Version** | All 9 modules with complete lessons & 7,100 MCQs (Module 1 already live) | 🔨 In development |
 
 ---
 
