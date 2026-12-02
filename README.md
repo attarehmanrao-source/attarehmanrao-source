@@ -16,6 +16,8 @@
 
 AI & Data Science professional from **Karachi, Pakistan**. I design and build complete, working AI platforms and free learning tools — every project below is live and free to use.
 
+> 🤝 **My work promise: no false claims, ever — what I promise, I deliver 100%, and ahead of the deadline.**
+
 - 🎓 Currently studying **AI, Machine Learning & Data Science** (Saylani IT Training)
 - 🤖 Creator of **MODELFORGE AI** — a full AI & ML engineering studio that runs in the browser
 - 🎖️ Background: **Pakistan Army (4 years)**, Retail Manager (5 years), Cashier at Colgate Pakistan (3 years) — discipline and consistency in everything I build
