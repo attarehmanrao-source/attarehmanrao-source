@@ -38,6 +38,8 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
 | 📄 **CV Dost** | Free CV builder with live preview + passport photo maker, in 20 languages | [cvdost.netlify.app](https://cvdost.netlify.app) |
 | ❤️ **PDF Loves Me** | 14 free PDF tools that run entirely in the browser — merge, split, compress, convert, OCR & more | [pdflovesme-app.netlify.app](https://pdflovesme-app.netlify.app) |
 | 🗜️ **Size Smarty** | Free image & video compressor — pick your target size with a slider and watch the quality change live, all in the browser | [sizesmarty.netlify.app](https://sizesmarty.netlify.app) |
+| 🩺 **Social Surgery** | Your social media growth doctor — paste a YouTube, Facebook, Instagram or TikTok link, answer a short checkup and get an honest diagnosis report with a 30-day growth plan and PDF | [socialsurgery.netlify.app](https://socialsurgery.netlify.app) |
+| 🐿️ **Squirrel SEO** | Free website SEO auditor — crawls your site, runs 20 real checks per page, keyword ideas, PageSpeed scores, PDF/CSV/Excel reports and your real Google rank from Search Console data | [squirrelseo.netlify.app](https://squirrelseo.netlify.app) |
 | 🎨 **DesignDost** | Design services & portfolio website | [designdoost.netlify.app](https://designdoost.netlify.app) |
 | 🛍️ **Delta Drop** | Product showcase & drops website | [deltadrop.netlify.app](https://deltadrop.netlify.app) |
 | 🎵 **TikAura** | TikTok-style entertainment web app | [tikaura.netlify.app](https://tikaura.netlify.app) |
