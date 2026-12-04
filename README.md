@@ -30,20 +30,68 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
 
 ### 🌐 Live Web Apps
 
-| Project | What it is | Live Demo |
-|---|---|---|
-| 🤖 **MODELFORGE AI** | AI & Machine Learning Engineering Studio — data analysis, model training, evaluation, prediction & export | [modelforge-ai.netlify.app](https://modelforge-ai.netlify.app) |
-| 🎓 **ASTRA AI** | Free AI/ML learning platform — 9 modules, 71 topics, 7,100 MCQs, lessons with diagrams, in a premium 3D-glass interface | [astraailab.netlify.app](https://astraailab.netlify.app) |
-| 🧒 **Baby Buddy** | Free kids' learning site — Quran (Qaida, Surahs, Kalimas, Duas) + school learning with tap-to-speak picture cards | [babybuddy-new.netlify.app](https://babybuddy-new.netlify.app) |
-| 📄 **CV Dost** | Free CV builder with live preview + passport photo maker, in 20 languages | [cvdost.netlify.app](https://cvdost.netlify.app) |
-| ❤️ **PDF Loves Me** | 14 free PDF tools that run entirely in the browser — merge, split, compress, convert, OCR & more | [pdflovesme-app.netlify.app](https://pdflovesme-app.netlify.app) |
-| 🗜️ **Size Smarty** | Free image & video compressor — pick your target size with a slider and watch the quality change live, all in the browser | [sizesmarty.netlify.app](https://sizesmarty.netlify.app) |
-| 🩺 **Social Surgery** | Your social media growth doctor — paste a YouTube, Facebook, Instagram or TikTok link, answer a short checkup and get an honest diagnosis report with a 30-day growth plan and PDF | [socialsurgery.netlify.app](https://socialsurgery.netlify.app) |
-| 🐿️ **Squirrel SEO** | Free website SEO auditor — crawls your site, runs 20 real checks per page, keyword ideas, PageSpeed scores, PDF/CSV/Excel reports and your real Google rank from Search Console data | [squirrelseo.netlify.app](https://squirrelseo.netlify.app) |
-| 🎨 **DesignDost** | Design services & portfolio website | [designdoost.netlify.app](https://designdoost.netlify.app) |
-| 🛍️ **Delta Drop** | Product showcase & drops website | [deltadrop.netlify.app](https://deltadrop.netlify.app) |
-| 🎵 **TikAura** | TikTok-style entertainment web app | [tikaura.netlify.app](https://tikaura.netlify.app) |
-| 🌐 **My Portfolio** | Personal portfolio — projects, experience & certificates | [mattaurrehmankhan.netlify.app](https://mattaurrehmankhan.netlify.app) |
+<table>
+  <tr>
+    <td align="center" width="120"><a href="https://modelforge-ai.netlify.app"><img src="https://modelforge-ai.netlify.app/icon-192.png" width="64" alt="MODELFORGE AI logo" /><br /><b>MODELFORGE AI</b></a></td>
+    <td>AI &amp; Machine Learning Engineering Studio — data analysis, model training, evaluation, prediction &amp; export</td>
+    <td align="center"><a href="https://modelforge-ai.netlify.app"><b>Live Demo</b></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="120"><a href="https://astraailab.netlify.app"><img src="https://astraailab.netlify.app/icon-512.png" width="64" alt="ASTRA AI logo" /><br /><b>ASTRA AI</b></a></td>
+    <td>Free AI/ML learning platform — 9 modules, 71 topics, 7,100 MCQs, lessons with diagrams, in a premium 3D-glass interface</td>
+    <td align="center"><a href="https://astraailab.netlify.app"><b>Live Demo</b></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="120"><a href="https://babybuddy-new.netlify.app"><img src="https://babybuddy-new.netlify.app/icon-192.png" width="64" alt="Baby Buddy logo" /><br /><b>Baby Buddy</b></a></td>
+    <td>Free kids' learning site — Quran (Qaida, Surahs, Kalimas, Duas) + school learning with tap-to-speak picture cards</td>
+    <td align="center"><a href="https://babybuddy-new.netlify.app"><b>Live Demo</b></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="120"><a href="https://cvdost.netlify.app"><img src="https://cvdost.netlify.app/icon-192.png" width="64" alt="CV Dost logo" /><br /><b>CV Dost</b></a></td>
+    <td>Free CV builder with live preview + passport photo maker, in 20 languages</td>
+    <td align="center"><a href="https://cvdost.netlify.app"><b>Live Demo</b></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="120"><a href="https://pdflovesme-app.netlify.app"><img src="https://pdflovesme-app.netlify.app/icon-192.png" width="64" alt="PDF Loves Me logo" /><br /><b>PDF Loves Me</b></a></td>
+    <td>14 free PDF tools that run entirely in the browser — merge, split, compress, convert, OCR &amp; more</td>
+    <td align="center"><a href="https://pdflovesme-app.netlify.app"><b>Live Demo</b></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="120"><a href="https://sizesmarty.netlify.app"><img src="https://sizesmarty.netlify.app/icon-512.png" width="64" alt="Size Smarty logo" /><br /><b>Size Smarty</b></a></td>
+    <td>Free image &amp; video compressor — pick your target size with a slider and watch the quality change live, all in the browser</td>
+    <td align="center"><a href="https://sizesmarty.netlify.app"><b>Live Demo</b></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="120"><a href="https://socialsurgery.netlify.app"><img src="https://socialsurgery.netlify.app/icon-192.png" width="64" alt="Social Surgery logo" /><br /><b>Social Surgery</b></a></td>
+    <td>Your social media growth doctor — paste a YouTube, Facebook, Instagram or TikTok link, answer a short checkup and get an honest diagnosis report with a 30-day growth plan and PDF</td>
+    <td align="center"><a href="https://socialsurgery.netlify.app"><b>Live Demo</b></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="120"><a href="https://squirrelseo.netlify.app"><img src="https://squirrelseo.netlify.app/icon-192.png" width="64" alt="Squirrel SEO logo" /><br /><b>Squirrel SEO</b></a></td>
+    <td>Free website SEO auditor — crawls your site, runs 20 real checks per page, keyword ideas, PageSpeed scores, PDF/CSV/Excel reports and your real Google rank from Search Console data</td>
+    <td align="center"><a href="https://squirrelseo.netlify.app"><b>Live Demo</b></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="120"><a href="https://designdoost.netlify.app"><img src="https://designdoost.netlify.app/icon-192.png" width="64" alt="DesignDost logo" /><br /><b>DesignDost</b></a></td>
+    <td>Design services &amp; portfolio website</td>
+    <td align="center"><a href="https://designdoost.netlify.app"><b>Live Demo</b></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="120"><a href="https://deltadrop.netlify.app"><img src="https://deltadrop.netlify.app/logo.png" width="64" alt="Delta Drop logo" /><br /><b>Delta Drop</b></a></td>
+    <td>Product showcase &amp; drops website</td>
+    <td align="center"><a href="https://deltadrop.netlify.app"><b>Live Demo</b></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="120"><a href="https://tikaura.netlify.app"><img src="https://tikaura.netlify.app/favicon.ico" width="64" alt="TikAura logo" /><br /><b>TikAura</b></a></td>
+    <td>TikTok-style entertainment web app</td>
+    <td align="center"><a href="https://tikaura.netlify.app"><b>Live Demo</b></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="120"><a href="https://mattaurrehmankhan.netlify.app"><img src="https://mattaurrehmankhan.netlify.app/icon-192.png" width="64" alt="Portfolio logo" /><br /><b>My Portfolio</b></a></td>
+    <td>Personal portfolio — projects, experience &amp; certificates</td>
+    <td align="center"><a href="https://mattaurrehmankhan.netlify.app"><b>Live Demo</b></a></td>
+  </tr>
+</table>
 
 ### 🚧 In Development
 
