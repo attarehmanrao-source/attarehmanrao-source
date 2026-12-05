@@ -47,6 +47,11 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
     <td align="center"><a href="https://target-trade.netlify.app"><b>Live Demo</b></a></td>
   </tr>
   <tr>
+    <td align="center" width="120"><a href="https://social-spy-tool.netlify.app"><img src="https://social-spy-tool.netlify.app/favicon.ico" width="64" alt="Social Spy logo" /><br /><b>Social Spy</b></a></td>
+    <td>Social profile checker — paste a company website or social profile link and get a report built from real public data: Facebook followers, YouTube subscribers, TikTok followers &amp; likes where public</td>
+    <td align="center"><a href="https://social-spy-tool.netlify.app"><b>Live Demo</b></a></td>
+  </tr>
+  <tr>
     <td align="center" width="120"><a href="https://astraailab.netlify.app"><img src="https://astraailab.netlify.app/icon-512.png" width="64" alt="ASTRA AI logo" /><br /><b>ASTRA AI</b></a></td>
     <td>Free AI/ML learning platform — 9 modules, 71 topics, 7,100 MCQs, lessons with diagrams, in a premium 3D-glass interface</td>
     <td align="center"><a href="https://astraailab.netlify.app"><b>Live Demo</b></a></td>
