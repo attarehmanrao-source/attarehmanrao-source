@@ -42,6 +42,11 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
     <td align="center"><a href="https://bondbaniya.netlify.app"><b>Live Demo</b></a></td>
   </tr>
   <tr>
+    <td align="center" width="120"><a href="https://target-trade.netlify.app"><img src="https://target-trade.netlify.app/favicon.ico" width="64" alt="Target Trade logo" /><br /><b>Target Trade</b></a></td>
+    <td>Trading-signal web app showing verified backtest results — live signal board with entry, target &amp; stop-loss and honest risk alerts</td>
+    <td align="center"><a href="https://target-trade.netlify.app"><b>Live Demo</b></a></td>
+  </tr>
+  <tr>
     <td align="center" width="120"><a href="https://astraailab.netlify.app"><img src="https://astraailab.netlify.app/icon-512.png" width="64" alt="ASTRA AI logo" /><br /><b>ASTRA AI</b></a></td>
     <td>Free AI/ML learning platform — 9 modules, 71 topics, 7,100 MCQs, lessons with diagrams, in a premium 3D-glass interface</td>
     <td align="center"><a href="https://astraailab.netlify.app"><b>Live Demo</b></a></td>
