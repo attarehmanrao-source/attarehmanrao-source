@@ -37,6 +37,11 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
     <td align="center"><a href="https://modelforge-ai.netlify.app"><b>Live Demo</b></a></td>
   </tr>
   <tr>
+    <td align="center" width="120"><a href="https://bondbaniya.netlify.app"><img src="https://bondbaniya.netlify.app/logo.png" width="64" alt="Bond Baniya logo" /><br /><b>Bond Baniya</b></a></td>
+    <td>Your smart global prize bond companion \u2014 verified prize bonds &amp; savings draws for 12 countries, bond number checker, draw calendar and results</td>
+    <td align="center"><a href="https://bondbaniya.netlify.app"><b>Live Demo</b></a></td>
+  </tr>
+  <tr>
     <td align="center" width="120"><a href="https://astraailab.netlify.app"><img src="https://astraailab.netlify.app/icon-512.png" width="64" alt="ASTRA AI logo" /><br /><b>ASTRA AI</b></a></td>
     <td>Free AI/ML learning platform — 9 modules, 71 topics, 7,100 MCQs, lessons with diagrams, in a premium 3D-glass interface</td>
     <td align="center"><a href="https://astraailab.netlify.app"><b>Live Demo</b></a></td>
@@ -97,8 +102,6 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
 
 | Project | What it is | Status |
 |---|---|---|
-| 👑 **LUDIQORA** | Premium Ludo game — royal gold & purple board, voice chat, 14 game modes (web + Android) | 🔨 In development |
-| 🧟 **ZOMBRAITH: The Last Dominion** | Offline 3D zombie survival shooter — 13 maps, boss battles, base building (Android) | 🔨 In development |
 | 🧠 **NEXORA AI** | Public AI SaaS platform — chat, document intelligence, agents & data analyst tools | 🔨 In development |
 
 ---
