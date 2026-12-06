@@ -52,6 +52,11 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
     <td align="center"><a href="https://social-spy-tool.netlify.app"><b>Live Demo</b></a></td>
   </tr>
   <tr>
+    <td align="center" width="120"><a href="https://jamia-masjid-bilal.netlify.app"><img src="https://jamia-masjid-bilal.netlify.app/icon.svg" width="64" alt="Jamia Masjid Bilal logo" /><br /><b>Jamia Masjid Bilal</b></a></td>
+    <td>Official mosque portal — 60 rooms: prayer times, Quran, Hadith, duas, gallery, events &amp; more</td>
+    <td align="center"><a href="https://jamia-masjid-bilal.netlify.app"><b>Live Demo</b></a></td>
+  </tr>
+  <tr>
     <td align="center" width="120"><a href="https://astraailab.netlify.app"><img src="https://astraailab.netlify.app/icon-512.png" width="64" alt="ASTRA AI logo" /><br /><b>ASTRA AI</b></a></td>
     <td>Free AI/ML learning platform — 9 modules, 71 topics, 7,100 MCQs, lessons with diagrams, in a premium 3D-glass interface</td>
     <td align="center"><a href="https://astraailab.netlify.app"><b>Live Demo</b></a></td>
