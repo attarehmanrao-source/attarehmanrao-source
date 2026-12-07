@@ -38,7 +38,7 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
   </tr>
   <tr>
     <td align="center" width="120"><a href="https://tvstreamora.netlify.app"><img src="https://tvstreamora.netlify.app/assets/logo-small.png" width="64" alt="TV Streamora logo" /><br /><b>TV Streamora</b></a></td>
-    <td>Free live TV streaming — 11,500+ free-to-air channels: live sports (PTV Sports, Ten Sports), movies, dramas, cartoons, kids, news &amp; music — categories, search, favourites and VPN tips for country-locked channels</td>
+    <td>Free live TV streaming — 29,000+ free-to-air channels: live sports (PTV Sports, Ten Sports), movies, dramas, cartoons, kids, news &amp; music — categories, search, favourites and VPN tips for country-locked channels</td>
     <td align="center"><a href="https://tvstreamora.netlify.app"><b>Live Demo</b></a></td>
   </tr>
   <tr>
