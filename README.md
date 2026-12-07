@@ -38,7 +38,7 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
   </tr>
   <tr>
     <td align="center" width="120"><a href="https://bondbaniya.netlify.app"><img src="https://bondbaniya.netlify.app/logo.png" width="64" alt="Bond Baniya logo" /><br /><b>Bond Baniya</b></a></td>
-    <td>Your smart global prize bond companion \u2014 verified prize bonds &amp; savings draws for 12 countries, bond number checker, draw calendar and results</td>
+    <td>Your smart global prize bond companion — verified prize bonds &amp; savings draws for 12 countries, bond number checker, draw calendar and results</td>
     <td align="center"><a href="https://bondbaniya.netlify.app"><b>Live Demo</b></a></td>
   </tr>
   <tr>
@@ -52,9 +52,14 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
     <td align="center"><a href="https://social-spy-tool.netlify.app"><b>Live Demo</b></a></td>
   </tr>
   <tr>
-    <td align="center" width="120"><a href="https://jamia-masjid-bilal.netlify.app"><img src="https://jamia-masjid-bilal.netlify.app/icon.svg" width="64" alt="Jamia Masjid Bilal logo" /><br /><b>Jamia Masjid Bilal</b></a></td>
-    <td>Official mosque portal — 60 rooms: prayer times, Quran, Hadith, duas, gallery, events &amp; more</td>
-    <td align="center"><a href="https://jamia-masjid-bilal.netlify.app"><b>Live Demo</b></a></td>
+    <td align="center" width="120"><a href="https://jamiamasjidbilal.netlify.app"><img src="https://jamiamasjidbilal.netlify.app/icon.svg" width="64" alt="Jamia Masjid Bilal logo" /><br /><b>Jamia Masjid Bilal</b></a></td>
+    <td>Official mosque portal — 63 rooms: prayer times, Quran, Hadith, duas, gallery, events &amp; more</td>
+    <td align="center"><a href="https://jamiamasjidbilal.netlify.app"><b>Live Demo</b></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="120"><a href="https://nonoise-app.netlify.app"><img src="https://nonoise-app.netlify.app/assets/logo-emblem.png" width="64" alt="No Noise logo" /><br /><b>No Noise</b></a></td>
+    <td>Free in-browser voice &amp; audio cleaning studio — noise reduction, EQ, effects &amp; MP3 export; your audio never leaves your device</td>
+    <td align="center"><a href="https://nonoise-app.netlify.app"><b>Live Demo</b></a></td>
   </tr>
   <tr>
     <td align="center" width="120"><a href="https://astraailab.netlify.app"><img src="https://astraailab.netlify.app/icon-512.png" width="64" alt="ASTRA AI logo" /><br /><b>ASTRA AI</b></a></td>
