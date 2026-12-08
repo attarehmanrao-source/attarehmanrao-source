@@ -47,106 +47,6 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
 
 ## 🌟 My Projects
 
-### 🌐 Live Web Apps
-
-<table>
-  <tr>
-    <td align="center" width="120"><a href="https://modelforge-ai.netlify.app"><img src="https://modelforge-ai.netlify.app/icon-192.png" width="64" alt="MODELFORGE AI logo" /><br /><b>MODELFORGE AI</b></a></td>
-    <td>AI &amp; Machine Learning Engineering Studio — data analysis, model training, evaluation, prediction &amp; export</td>
-    <td align="center"><a href="https://modelforge-ai.netlify.app"><b>Live Demo</b></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="120"><a href="https://tvstreamora.netlify.app"><img src="https://tvstreamora.netlify.app/assets/logo-small.png" width="64" alt="TV Streamora logo" /><br /><b>TV Streamora</b></a></td>
-    <td>Free live TV streaming — 31,000+ free-to-air channels: live sports (PTV Sports, Ten Sports), movies, dramas, cartoons, kids, news &amp; music — categories, search, favourites and VPN tips for country-locked channels</td>
-    <td align="center"><a href="https://tvstreamora.netlify.app"><b>Live Demo</b></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="120"><a href="https://radiostreamora.netlify.app"><img src="https://radiostreamora.netlify.app/assets/logo-small.png" width="64" alt="Radio Streamora logo" /><br /><b>Radio Streamora</b></a></td>
-    <td>Free online radio streaming — 62,000+ internet radio stations: pop, rock, jazz, classical, news, talk, Bollywood, Arabic &amp; country-wise radio — categories, search, favourites and a live player bar</td>
-    <td align="center"><a href="https://radiostreamora.netlify.app"><b>Live Demo</b></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="120"><a href="https://bondbaniya.netlify.app"><img src="https://bondbaniya.netlify.app/logo.png" width="64" alt="Bond Baniya logo" /><br /><b>Bond Baniya</b></a></td>
-    <td>Your smart global prize bond companion — verified prize bonds &amp; savings draws for 12 countries, bond number checker, draw calendar and results</td>
-    <td align="center"><a href="https://bondbaniya.netlify.app"><b>Live Demo</b></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="120"><a href="https://target-trade.netlify.app"><img src="https://target-trade.netlify.app/favicon.ico" width="64" alt="Target Trade logo" /><br /><b>Target Trade</b></a></td>
-    <td>Trading-signal web app showing verified backtest results — live signal board with entry, target &amp; stop-loss and honest risk alerts</td>
-    <td align="center"><a href="https://target-trade.netlify.app"><b>Live Demo</b></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="120"><a href="https://social-spy-tool.netlify.app"><img src="https://social-spy-tool.netlify.app/favicon.ico" width="64" alt="Social Spy logo" /><br /><b>Social Spy</b></a></td>
-    <td>Social profile checker — paste a company website or social profile link and get a report built from real public data: Facebook followers, YouTube subscribers, TikTok followers &amp; likes where public</td>
-    <td align="center"><a href="https://social-spy-tool.netlify.app"><b>Live Demo</b></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="120"><a href="https://jamiamasjidbilal.netlify.app"><img src="https://jamiamasjidbilal.netlify.app/icon.svg" width="64" alt="Jamia Masjid Bilal logo" /><br /><b>Jamia Masjid Bilal</b></a></td>
-    <td>Official mosque portal — 63 rooms: prayer times, Quran, Hadith, duas, gallery, events &amp; more</td>
-    <td align="center"><a href="https://jamiamasjidbilal.netlify.app"><b>Live Demo</b></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="120"><a href="https://nonoise-app.netlify.app"><img src="https://nonoise-app.netlify.app/assets/logo-emblem.png" width="64" alt="No Noise logo" /><br /><b>No Noise</b></a></td>
-    <td>Free in-browser voice &amp; audio cleaning studio — noise reduction, EQ, effects &amp; MP3 export; your audio never leaves your device</td>
-    <td align="center"><a href="https://nonoise-app.netlify.app"><b>Live Demo</b></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="120"><a href="https://astraailab.netlify.app"><img src="https://astraailab.netlify.app/icon-512.png" width="64" alt="ASTRA AI logo" /><br /><b>ASTRA AI</b></a></td>
-    <td>Free AI/ML learning platform — 9 modules, 71 topics, 7,100 MCQs, lessons with diagrams, in a premium 3D-glass interface</td>
-    <td align="center"><a href="https://astraailab.netlify.app"><b>Live Demo</b></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="120"><a href="https://babybuddy-new.netlify.app"><img src="https://babybuddy-new.netlify.app/icon-192.png" width="64" alt="Baby Buddy logo" /><br /><b>Baby Buddy</b></a></td>
-    <td>Free kids' learning site — Quran (Qaida, Surahs, Kalimas, Duas) + school learning with tap-to-speak picture cards</td>
-    <td align="center"><a href="https://babybuddy-new.netlify.app"><b>Live Demo</b></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="120"><a href="https://cvdost.netlify.app"><img src="https://cvdost.netlify.app/icon-192.png" width="64" alt="CV Dost logo" /><br /><b>CV Dost</b></a></td>
-    <td>Free CV builder with live preview + passport photo maker, in 20 languages</td>
-    <td align="center"><a href="https://cvdost.netlify.app"><b>Live Demo</b></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="120"><a href="https://pdflovesme-app.netlify.app"><img src="https://pdflovesme-app.netlify.app/icon-192.png" width="64" alt="PDF Loves Me logo" /><br /><b>PDF Loves Me</b></a></td>
-    <td>14 free PDF tools that run entirely in the browser — merge, split, compress, convert, OCR &amp; more</td>
-    <td align="center"><a href="https://pdflovesme-app.netlify.app"><b>Live Demo</b></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="120"><a href="https://sizesmarty.netlify.app"><img src="https://sizesmarty.netlify.app/icon-512.png" width="64" alt="Size Smarty logo" /><br /><b>Size Smarty</b></a></td>
-    <td>Free image &amp; video compressor — pick your target size with a slider and watch the quality change live, all in the browser</td>
-    <td align="center"><a href="https://sizesmarty.netlify.app"><b>Live Demo</b></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="120"><a href="https://socialsurgery.netlify.app"><img src="https://socialsurgery.netlify.app/icon-192.png" width="64" alt="Social Surgery logo" /><br /><b>Social Surgery</b></a></td>
-    <td>Your social media growth doctor — paste a YouTube, Facebook, Instagram or TikTok link, answer a short checkup and get an honest diagnosis report with a 30-day growth plan and PDF</td>
-    <td align="center"><a href="https://socialsurgery.netlify.app"><b>Live Demo</b></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="120"><a href="https://squirrelseo.netlify.app"><img src="https://squirrelseo.netlify.app/icon-192.png" width="64" alt="Squirrel SEO logo" /><br /><b>Squirrel SEO</b></a></td>
-    <td>Free website SEO auditor — crawls your site, runs 20 real checks per page, keyword ideas, PageSpeed scores, PDF/CSV/Excel reports and your real Google rank from Search Console data</td>
-    <td align="center"><a href="https://squirrelseo.netlify.app"><b>Live Demo</b></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="120"><a href="https://designdoost.netlify.app"><img src="https://designdoost.netlify.app/icon-192.png" width="64" alt="DesignDost logo" /><br /><b>DesignDost</b></a></td>
-    <td>Design services &amp; portfolio website</td>
-    <td align="center"><a href="https://designdoost.netlify.app"><b>Live Demo</b></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="120"><a href="https://deltadrop.netlify.app"><img src="https://deltadrop.netlify.app/logo.png" width="64" alt="Delta Drop logo" /><br /><b>Delta Drop</b></a></td>
-    <td>Product showcase &amp; drops website</td>
-    <td align="center"><a href="https://deltadrop.netlify.app"><b>Live Demo</b></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="120"><a href="https://tikaura.netlify.app"><img src="https://tikaura.netlify.app/favicon.ico" width="64" alt="TikAura logo" /><br /><b>TikAura</b></a></td>
-    <td>TikTok-style entertainment web app</td>
-    <td align="center"><a href="https://tikaura.netlify.app"><b>Live Demo</b></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="120"><a href="https://mattaurrehmankhan.netlify.app"><img src="https://mattaurrehmankhan.netlify.app/icon-192.png" width="64" alt="Portfolio logo" /><br /><b>My Portfolio</b></a></td>
-    <td>Personal portfolio — projects, experience &amp; certificates</td>
-    <td align="center"><a href="https://mattaurrehmankhan.netlify.app"><b>Live Demo</b></a></td>
-  </tr>
-</table>
-
 ### 🚧 In Development
 
 | Project | What it is | Status |
@@ -176,13 +76,6 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
 
 
 **Machine Learning · Data Analysis · Data Visualisation · Deep Learning basics · Prompt Engineering · Building free AI tools for the web**
-
----
-
-## 🏆 Certifications
-
-**11 professional certificates** — Cisco · Microsoft · Simplilearn
-📜 See them here: [my-certifications](https://github.com/attarehmanrao-source/my-certifications)
 
 ---
 
@@ -282,6 +175,7 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
     <td align="center" width="110"><a href="https://deltadrop.netlify.app"><img src="https://deltadrop.netlify.app/logo.png" height="56" alt="Delta Drop logo" /><br /><b>Delta Drop</b></a></td>
     <td align="center" width="110"><a href="https://tikaura.netlify.app"><img src="https://tikaura.netlify.app/favicon.ico" height="56" alt="TikAura logo" /><br /><b>TikAura</b></a></td>
     <td align="center" width="110"><a href="https://mattaurrehmankhan.netlify.app"><img src="https://mattaurrehmankhan.netlify.app/icon-192.png" height="56" alt="My Portfolio logo" /><br /><b>My Portfolio</b></a></td>
+    <td align="center" width="110"><a href="https://yelodatasets.netlify.app"><img src="https://yelodatasets.netlify.app/assets/logo.png" height="56" alt="Ye Lo Datasets logo" /><br /><b>Ye Lo Datasets</b></a></td>
   </tr>
 </table>
 
