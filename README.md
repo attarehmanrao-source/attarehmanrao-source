@@ -191,6 +191,15 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
   <a href="https://www.fiverr.com/attarehmanrao" target="_blank"><img src="https://img.shields.io/badge/Fiverr-attarehmanrao-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr" /></a>
 </p>
 
+## 🕹️ Pac-Man is eating my contribution graph
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/attarehmanrao-source/attarehmanrao-source/output/pacman.svg" alt="Pac-Man eating my contribution graph" />
+</p>
 ---
 
 <p align="center"><b>Developed by M ATTA UR REHMAN KHAN</b> · WhatsApp: 0348-2678524</p>
+
+<p align="center"><b>Thanks for visiting my profile</b></p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" width="100%" alt="Footer wave" />
