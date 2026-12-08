@@ -227,6 +227,64 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
 </p>
 ---
 
+<p align="center">
+  <img src="bulb.svg" alt="Switch on the bulb before you see our talent" width="900" />
+</p>
+<p align="center"><i>Hamari qabliyat dekhne se pehle bulb jala lo</i></p>
+
+<h2 align="center">🏆 My Certificates</h2>
+
+<table align="center">
+  <tr><th>Certificate</th><th>Issuer</th></tr>
+  <tr><td><a href="https://github.com/attarehmanrao-source/my-certifications/blob/main/intro_to_ai.jpg">Introduction to Artificial Intelligence</a></td><td>Simplilearn SkillUp</td></tr>
+  <tr><td><a href="https://github.com/attarehmanrao-source/my-certifications/blob/main/ai_beginners_guide.jpg">Artificial Intelligence Beginners Guide</a></td><td>Simplilearn SkillUp</td></tr>
+  <tr><td><a href="https://github.com/attarehmanrao-source/my-certifications/blob/main/cisco-modern-ai.jpg">Cisco Modern AI</a></td><td>Cisco</td></tr>
+  <tr><td><a href="https://github.com/attarehmanrao-source/my-certifications/blob/main/python_for_beginners.jpg">Python for Beginners</a></td><td>Simplilearn SkillUp</td></tr>
+  <tr><td><a href="https://github.com/attarehmanrao-source/my-certifications/blob/main/cisco-python-essentials-1.jpg">Cisco Python Essentials 1</a></td><td>Cisco</td></tr>
+  <tr><td><a href="https://github.com/attarehmanrao-source/my-certifications/blob/main/cisco-python-essentials-2.jpg">Cisco Python Essentials 2</a></td><td>Cisco</td></tr>
+  <tr><td><a href="https://github.com/attarehmanrao-source/my-certifications/blob/main/ms-pytest.jpg">MS Pytest Framework</a></td><td>Microsoft</td></tr>
+  <tr><td><a href="https://github.com/attarehmanrao-source/my-certifications/blob/main/cisco-data-science.jpg">Cisco Data Science</a></td><td>Cisco</td></tr>
+  <tr><td><a href="https://github.com/attarehmanrao-source/my-certifications/blob/main/ms-copilot-minigame.jpg">MS Copilot Mini Game</a></td><td>Microsoft</td></tr>
+  <tr><td><a href="https://github.com/attarehmanrao-source/my-certifications/blob/main/ms-minecraft-python.jpg">MS Minecraft Python</a></td><td>Microsoft</td></tr>
+  <tr><td><a href="https://github.com/attarehmanrao-source/my-certifications/blob/main/coding-night-hackathon.jpg">Coding Night Hackathon</a></td><td>Hackathon</td></tr>
+</table>
+
+<p align="center">
+  <a href="https://mattaurrehmankhan.netlify.app" target="_blank"><img src="https://img.shields.io/badge/Visit_My-Website-0a66c2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit My Website" /></a>
+</p>
+
+<h2 align="center">🌐 My Websites</h2>
+
+<table align="center">
+  <tr>
+    <td align="center" width="110"><a href="https://modelforge-ai.netlify.app"><img src="https://modelforge-ai.netlify.app/icon-192.png" height="56" alt="MODELFORGE AI logo" /><br /><b>MODELFORGE AI</b></a></td>
+    <td align="center" width="110"><a href="https://tvstreamora.netlify.app"><img src="https://tvstreamora.netlify.app/assets/logo-small.png" height="56" alt="TV Streamora logo" /><br /><b>TV Streamora</b></a></td>
+    <td align="center" width="110"><a href="https://radiostreamora.netlify.app"><img src="https://radiostreamora.netlify.app/assets/logo-small.png" height="56" alt="Radio Streamora logo" /><br /><b>Radio Streamora</b></a></td>
+    <td align="center" width="110"><a href="https://bondbaniya.netlify.app"><img src="https://bondbaniya.netlify.app/logo.png" height="56" alt="Bond Baniya logo" /><br /><b>Bond Baniya</b></a></td>
+    <td align="center" width="110"><a href="https://target-trade.netlify.app"><img src="https://target-trade.netlify.app/favicon.ico" height="56" alt="Target Trade logo" /><br /><b>Target Trade</b></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><a href="https://social-spy-tool.netlify.app"><img src="https://social-spy-tool.netlify.app/favicon.ico" height="56" alt="Social Spy logo" /><br /><b>Social Spy</b></a></td>
+    <td align="center" width="110"><a href="https://jamiamasjidbilal.netlify.app"><img src="https://jamiamasjidbilal.netlify.app/icon.svg" height="56" alt="Jamia Masjid Bilal logo" /><br /><b>Jamia Masjid Bilal</b></a></td>
+    <td align="center" width="110"><a href="https://nonoise-app.netlify.app"><img src="https://nonoise-app.netlify.app/assets/logo-emblem.png" height="56" alt="No Noise logo" /><br /><b>No Noise</b></a></td>
+    <td align="center" width="110"><a href="https://astraailab.netlify.app"><img src="https://astraailab.netlify.app/icon-512.png" height="56" alt="ASTRA AI logo" /><br /><b>ASTRA AI</b></a></td>
+    <td align="center" width="110"><a href="https://babybuddy-new.netlify.app"><img src="https://babybuddy-new.netlify.app/icon-192.png" height="56" alt="Baby Buddy logo" /><br /><b>Baby Buddy</b></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><a href="https://cvdost.netlify.app"><img src="https://cvdost.netlify.app/icon-192.png" height="56" alt="CV Dost logo" /><br /><b>CV Dost</b></a></td>
+    <td align="center" width="110"><a href="https://pdflovesme-app.netlify.app"><img src="https://pdflovesme-app.netlify.app/icon-192.png" height="56" alt="PDF Loves Me logo" /><br /><b>PDF Loves Me</b></a></td>
+    <td align="center" width="110"><a href="https://sizesmarty.netlify.app"><img src="https://sizesmarty.netlify.app/icon-512.png" height="56" alt="Size Smarty logo" /><br /><b>Size Smarty</b></a></td>
+    <td align="center" width="110"><a href="https://socialsurgery.netlify.app"><img src="https://socialsurgery.netlify.app/icon-192.png" height="56" alt="Social Surgery logo" /><br /><b>Social Surgery</b></a></td>
+    <td align="center" width="110"><a href="https://squirrelseo.netlify.app"><img src="https://squirrelseo.netlify.app/icon-192.png" height="56" alt="Squirrel SEO logo" /><br /><b>Squirrel SEO</b></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><a href="https://designdoost.netlify.app"><img src="https://designdoost.netlify.app/icon-192.png" height="56" alt="DesignDost logo" /><br /><b>DesignDost</b></a></td>
+    <td align="center" width="110"><a href="https://deltadrop.netlify.app"><img src="https://deltadrop.netlify.app/logo.png" height="56" alt="Delta Drop logo" /><br /><b>Delta Drop</b></a></td>
+    <td align="center" width="110"><a href="https://tikaura.netlify.app"><img src="https://tikaura.netlify.app/favicon.ico" height="56" alt="TikAura logo" /><br /><b>TikAura</b></a></td>
+    <td align="center" width="110"><a href="https://mattaurrehmankhan.netlify.app"><img src="https://mattaurrehmankhan.netlify.app/icon-192.png" height="56" alt="My Portfolio logo" /><br /><b>My Portfolio</b></a></td>
+  </tr>
+</table>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:0072FF,100:00C9FF&height=140&section=header&text=Thanks%20for%20Visiting&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=55" width="100%" alt="Thanks for Visiting" />
 
 <p align="center">
