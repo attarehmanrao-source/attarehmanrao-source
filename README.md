@@ -1,3 +1,9 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=250&section=header&text=M%20ATTA%20UR%20REHMAN%20KHAN&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="M ATTA UR REHMAN KHAN" />
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F8FF0&center=true&vCenter=true&width=640&lines=SEO+Specialist;Content+Writer;Web+Developer;Building+free+tools+for+everyone" alt="Typing SVG" />
+</p>
+
 <h1 align="center">Hi 👋, I'm M Atta Ur Rehman Khan</h1>
 <h3 align="center">AI &amp; Data Science Professional · Builder of AI Platforms, Learning Websites &amp; Games</h3>
 
@@ -9,6 +15,19 @@
   <a href="https://mattaurrehmankhan.netlify.app"><img src="https://img.shields.io/badge/Portfolio-Website-0a66c2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio Website" /></a>
   <a href="https://wa.me/923482678524"><img src="https://img.shields.io/badge/WhatsApp-0348--2678524-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=attarehmanrao-source&label=Profile%20Views&color=2F8FF0&style=for-the-badge" alt="Profile Views" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/attarehmanrao-source"><img src="https://img.shields.io/badge/GitHub-attarehmanrao--source-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/m-atta-ur-rehman-khan/"><img src="https://img.shields.io/badge/LinkedIn-M%20Atta%20Ur%20Rehman%20Khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.youtube.com/@attarehmanrao"><img src="https://img.shields.io/badge/YouTube-@attarehmanrao-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://www.instagram.com/atta.rehman.rao.2025"><img src="https://img.shields.io/badge/Instagram-atta.rehman.rao.2025-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.facebook.com/atta.rehman.rao.2025"><img src="https://img.shields.io/badge/Facebook-atta.rehman.rao.2025-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://www.fiverr.com/attarehmanrao"><img src="https://img.shields.io/badge/Fiverr-attarehmanrao-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr" /></a>
+</p>
+
 
 ---
 
@@ -134,6 +153,8 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
 |---|---|---|
 | 🧠 **NEXORA AI** | Public AI SaaS platform — chat, document intelligence, agents & data analyst tools | 🔨 In development |
 
+<p align="center">⭐ If any of my projects help you, please give it a star — it encourages me to build more free tools for everyone.</p>
+
 ---
 
 ## 🛠️ Skills & Tools
@@ -149,6 +170,10 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
   <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/></a>
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/></a>
 </p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,tensorflow,js,html,css,git&theme=dark" alt="Skills" />
+</p>
+
 
 **Machine Learning · Data Analysis · Data Visualisation · Deep Learning basics · Prompt Engineering · Building free AI tools for the web**
 
@@ -179,6 +204,10 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
   <img src="https://github-readme-stats.vercel.app/api?username=attarehmanrao-source&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=attarehmanrao-source&layout=compact&theme=tokyonight" alt="Top Languages" height="165" />
 </p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=attarehmanrao-source&theme=tokyonight" alt="GitHub Streak" height="165" />
+</p>
+
 
 ---
 
@@ -199,6 +228,8 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
 ---
 
 <p align="center"><b>Developed by M ATTA UR REHMAN KHAN</b> · WhatsApp: 0348-2678524</p>
+<p align="center">⭐ If any of my projects help you, please give it a star — it encourages me to build more free tools for everyone.</p>
+
 
 <p align="center"><b>Thanks for visiting my profile</b></p>
 
