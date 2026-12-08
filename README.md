@@ -227,10 +227,14 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
 </p>
 ---
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:0072FF,100:00C9FF&height=140&section=header&text=Thanks%20for%20Visiting&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=55" width="100%" alt="Thanks for Visiting" />
+
+<p align="center">
+  <a href="https://wa.me/923482678524" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-0348--2678524-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="https://mattaurrehmankhan.netlify.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Website-0a66c2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio Website" /></a>
+</p>
+
 <p align="center"><b>Developed by M ATTA UR REHMAN KHAN</b> · WhatsApp: 0348-2678524</p>
 <p align="center">⭐ If any of my projects help you, please give it a star — it encourages me to build more free tools for everyone.</p>
 
-
-<p align="center"><b>Thanks for visiting my profile</b></p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" width="100%" alt="Footer wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:0072FF,100:00C9FF&height=120&section=footer" width="100%" alt="Footer wave" />
