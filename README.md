@@ -116,7 +116,7 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
 ## 🕹️ Pac-Man is eating my contribution graph
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/attarehmanrao-source/attarehmanrao-source/output/pacman.svg" alt="Pac-Man eating my contribution graph" />
+  <img src="https://raw.githubusercontent.com/attarehmanrao-source/attarehmanrao-source/output/pacman-contribution-graph.svg" alt="Pac-Man eating my contribution graph" />
 </p>
 ---
 
