@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+  <rect width="900" height="300" fill="#0a192f"/>
+  <defs>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFD93D" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#FFB703" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFB703" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- faint background stars -->
+  <g fill="#ffffff">
+    <circle cx="60" cy="40" r="2" opacity="0.35"/>
+    <circle cx="420" cy="30" r="1.6" opacity="0.25"/>
+    <circle cx="860" cy="52" r="2" opacity="0.3"/>
+    <circle cx="520" cy="262" r="1.6" opacity="0.22"/>
+    <circle cx="872" cy="248" r="2" opacity="0.28"/>
+    <circle cx="36" cy="150" r="1.6" opacity="0.22"/>
+  </g>
+
+  <!-- soft glow behind the bear, gently pulsing -->
+  <circle cx="195" cy="150" r="128" fill="url(#halo)" opacity="0.35">
+    <animate attributeName="opacity" values="0.35;0.55;0.35" dur="3.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- sparkles, twinkling in turn -->
+  <g>
+    <path d="M0 -11 L2.8 -2.8 L11 0 L2.8 2.8 L0 11 L-2.8 2.8 L-11 0 L-2.8 -2.8 Z" transform="translate(88 52)" fill="#FFD93D" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="2.6s" begin="0s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 -9 L2.3 -2.3 L9 0 L2.3 2.3 L0 9 L-2.3 2.3 L-9 0 L-2.3 -2.3 Z" transform="translate(352 196)" fill="#00C9FF" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="2.6s" begin="0.9s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 -8 L2 -2 L8 0 L2 2 L0 8 L-2 2 L-8 0 L-2 -2 Z" transform="translate(96 226)" fill="#00C9FF" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="2.6s" begin="1.7s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- ======== teddy bear, gently bobbing ======== -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="2.4s" repeatCount="indefinite"/>
+
+    <!-- feet -->
+    <ellipse cx="146" cy="266" rx="24" ry="13" fill="#B07D4F"/>
+    <ellipse cx="244" cy="266" rx="24" ry="13" fill="#B07D4F"/>
+    <ellipse cx="146" cy="264" rx="12" ry="7" fill="#F2D5B8"/>
+    <ellipse cx="244" cy="264" rx="12" ry="7" fill="#F2D5B8"/>
+
+    <!-- body and belly -->
+    <ellipse cx="195" cy="218" rx="60" ry="54" fill="#C68B59"/>
+    <ellipse cx="195" cy="228" rx="37" ry="35" fill="#F2D5B8"/>
+
+    <!-- left arm, resting at the side -->
+    <ellipse cx="138" cy="202" rx="15" ry="33" fill="#B07D4F" transform="rotate(18 138 202)"/>
+
+    <!-- head group, lowered so the head overlaps the body -->
+    <g transform="translate(0 8)">
+    <!-- ears -->
+    <circle cx="148" cy="58" r="22" fill="#B07D4F"/>
+    <circle cx="242" cy="58" r="22" fill="#B07D4F"/>
+    <circle cx="148" cy="58" r="11" fill="#F2D5B8"/>
+    <circle cx="242" cy="58" r="11" fill="#F2D5B8"/>
+
+    <!-- head -->
+    <circle cx="195" cy="105" r="58" fill="#C68B59"/>
+
+    <!-- cheeks -->
+    <ellipse cx="157" cy="124" rx="10" ry="6" fill="#FF9DB0" opacity="0.55"/>
+    <ellipse cx="233" cy="124" rx="10" ry="6" fill="#FF9DB0" opacity="0.55"/>
+
+    <!-- muzzle, nose and mouth -->
+    <ellipse cx="195" cy="129" rx="30" ry="22" fill="#F2D5B8"/>
+    <ellipse cx="195" cy="118" rx="10" ry="7" fill="#5B3A29"/>
+    <path d="M195 125 L195 131" stroke="#5B3A29" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M181 132 Q188 139 195 131 Q202 139 209 132" fill="none" stroke="#5B3A29" stroke-width="2.4" stroke-linecap="round"/>
+
+    <!-- eyes, blinking -->
+    <ellipse cx="173" cy="98" rx="6" ry="6.5" fill="#2B1C10">
+      <animate attributeName="ry" values="6.5;6.5;0.8;6.5" keyTimes="0;0.9;0.95;1" dur="3.6s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="217" cy="98" rx="6" ry="6.5" fill="#2B1C10">
+      <animate attributeName="ry" values="6.5;6.5;0.8;6.5" keyTimes="0;0.9;0.95;1" dur="3.6s" repeatCount="indefinite"/>
+    </ellipse>
+    </g>
+
+    <!-- right arm, raised and waving -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-12 248 182;16 248 182;-12 248 182" dur="1.6s" repeatCount="indefinite"/>
+      <ellipse cx="274" cy="148" rx="15" ry="34" fill="#C68B59" transform="rotate(-18 274 148)"/>
+      <circle cx="283" cy="117" r="16" fill="#C68B59"/>
+      <circle cx="283" cy="117" r="8" fill="#F2D5B8"/>
+    </g>
+  </g>
+
+  <!-- floating heart beside the waving paw -->
+  <g fill="#FF5C8A">
+    <animateTransform attributeName="transform" type="translate" values="322 54;322 40;322 54" dur="3s" repeatCount="indefinite"/>
+    <path d="M0 8 C0 4 -3 0 -7 0 C-12 0 -15 4 -15 8 C-15 14 -7 19 0 25 C7 19 15 14 15 8 C15 4 12 0 7 0 C3 0 0 4 0 8 Z">
+      <animate attributeName="opacity" values="0.55;1;0.55" dur="3s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- text -->
+  <text x="628" y="140" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="bold" fill="#FFD93D">Welcome to my profile!</text>
+  <text x="628" y="180" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="19" letter-spacing="3" fill="#00C9FF">M ATTA UR REHMAN KHAN</text>
+</svg>
