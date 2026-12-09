@@ -29,6 +29,11 @@
 </p>
 
 
+
+<p align="center">
+  <img src="teddy.svg" alt="Animated teddy bear welcoming visitors" width="640">
+</p>
+<p align="center"><i>Welcome to my profile, glad you are here</i></p>
 ---
 
 ## 🚀 About Me
