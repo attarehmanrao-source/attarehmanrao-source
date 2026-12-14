@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mattaurrehmankhan.netlify.app"><img src="https://img.shields.io/badge/Portfolio-Website-0a66c2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio Website" /></a>
+  <a href="https://mattaurrehman-portfolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-Website-0a66c2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio Website" /></a>
   <a href="https://wa.me/923482678524"><img src="https://img.shields.io/badge/WhatsApp-0348--2678524-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 </p>
 <p align="center">
@@ -51,6 +51,14 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
 ---
 
 ## 🌟 My Projects
+
+### 🆕 Latest Live Platforms
+
+| Project | What it is | Live |
+|---|---|---|
+| 🤖 **ALFA AI** | AI agent builder and automation studio. Build Agents. Create the Future. Free and local first. | https://alfa-ai-app.netlify.app |
+| 🌍 **CONNECTORA** | Connecting Minds. Empowering Humanity. Global knowledge, education and innovation ecosystem. | https://connectora.netlify.app |
+
 
 ### 🚧 In Development
 
@@ -148,7 +156,7 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
 </table>
 
 <p align="center">
-  <a href="https://mattaurrehmankhan.netlify.app" target="_blank"><img src="https://img.shields.io/badge/Visit_My-Website-0a66c2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit My Website" /></a>
+  <a href="https://mattaurrehman-portfolio.netlify.app" target="_blank"><img src="https://img.shields.io/badge/Visit_My-Website-0a66c2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit My Website" /></a>
 </p>
 
 <h2 align="center">🌐 My Websites</h2>
@@ -156,7 +164,7 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
 <table align="center">
   <tr>
     <td align="center" width="110"><a href="https://modelforge-ai.netlify.app"><img src="https://modelforge-ai.netlify.app/icon-192.png" height="56" alt="MODELFORGE AI logo" /><br /><b>MODELFORGE AI</b></a></td>
-    <td align="center" width="110"><a href="https://tvstreamora.netlify.app"><img src="https://tvstreamora.netlify.app/assets/logo-small.png" height="56" alt="TV Streamora logo" /><br /><b>TV Streamora</b></a></td>
+    <td align="center" width="110"><a href="https://tv-streamora.netlify.app"><img src="https://tv-streamora.netlify.app/assets/logo-small.png" height="56" alt="TV Streamora logo" /><br /><b>TV Streamora</b></a></td>
     <td align="center" width="110"><a href="https://radiostreamora.netlify.app"><img src="https://radiostreamora.netlify.app/assets/logo-small.png" height="56" alt="Radio Streamora logo" /><br /><b>Radio Streamora</b></a></td>
     <td align="center" width="110"><a href="https://bondbaniya.netlify.app"><img src="https://bondbaniya.netlify.app/logo.png" height="56" alt="Bond Baniya logo" /><br /><b>Bond Baniya</b></a></td>
     <td align="center" width="110"><a href="https://target-trade.netlify.app"><img src="https://target-trade.netlify.app/favicon.ico" height="56" alt="Target Trade logo" /><br /><b>Target Trade</b></a></td>
@@ -179,7 +187,7 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
     <td align="center" width="110"><a href="https://designdoost.netlify.app"><img src="https://designdoost.netlify.app/icon-192.png" height="56" alt="DesignDost logo" /><br /><b>DesignDost</b></a></td>
     <td align="center" width="110"><a href="https://deltadrop.netlify.app"><img src="https://deltadrop.netlify.app/logo.png" height="56" alt="Delta Drop logo" /><br /><b>Delta Drop</b></a></td>
     <td align="center" width="110"><a href="https://tikaura.netlify.app"><img src="https://tikaura.netlify.app/favicon.ico" height="56" alt="TikAura logo" /><br /><b>TikAura</b></a></td>
-    <td align="center" width="110"><a href="https://mattaurrehmankhan.netlify.app"><img src="https://mattaurrehmankhan.netlify.app/icon-192.png" height="56" alt="My Portfolio logo" /><br /><b>My Portfolio</b></a></td>
+    <td align="center" width="110"><a href="https://mattaurrehman-portfolio.netlify.app"><img src="https://mattaurrehman-portfolio.netlify.app/icon-192.png" height="56" alt="My Portfolio logo" /><br /><b>My Portfolio</b></a></td>
     <td align="center" width="110"><a href="https://yelodatasets.netlify.app"><img src="https://yelodatasets.netlify.app/assets/logo.png" height="56" alt="Ye Lo Datasets logo" /><br /><b>Ye Lo Datasets</b></a></td>
   </tr>
 </table>
@@ -188,7 +196,7 @@ AI & Data Science professional from **Karachi, Pakistan**. I design and build co
 
 <p align="center">
   <a href="https://wa.me/923482678524" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-0348--2678524-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-  <a href="https://mattaurrehmankhan.netlify.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Website-0a66c2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio Website" /></a>
+  <a href="https://mattaurrehman-portfolio.netlify.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Website-0a66c2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio Website" /></a>
 </p>
 
 <p align="center"><b>Developed by M ATTA UR REHMAN KHAN</b> · WhatsApp: 0348-2678524</p>
